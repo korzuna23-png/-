@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Лето — Безопасность</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: 'Comic Sans MS', Arial, sans-serif;
+    background: linear-gradient(135deg, #fff9c4 0%, #ffe082 100%);
+    min-height: 100vh;
+    padding: 20px;
+  }
+  .back {
+    display: inline-block;
+    background: #FF9800;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(255,152,0,0.4);
+    transition: transform 0.2s;
+  }
+  .back:hover { transform: scale(1.08); }
+  h1 {
+    text-align: center;
+    color: #e65100;
+    font-size: 40px;
+    margin: 20px 0;
+    text-shadow: 2px 2px 0 white;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: 20px auto;
+  }
+  .tip {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    border-left: 8px solid #FF9800;
+    transition: transform 0.3s;
+    animation: fadeIn 0.8s ease;
+  }
+  .tip:hover { transform: translateY(-8px) rotate(-1deg); }
+  .tip .icon { font-size: 50px; display: block; margin-bottom: 10px; }
+  .tip h2 { color: #e65100; font-size: 20px; margin-bottom: 8px; }
+  .tip p { color: #444; font-size: 16px; line-height: 1.5; }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+</head>
+<body>
+  <a href="index.html" class="back">⬅ Назад на главную</a>
+  <h1>☀️ Безопасность летом</h1>
+
+  <div class="grid">
+    <div class="tip">
+      <span class="icon">🧴</span>
+      <h2>Защищайся от солнца</h2>
+      <p>Носи панамку и мажься кремом. На солнце нельзя долго без защиты.</p>
+    </div>
+    <div class="tip">
+      <span class="icon">🏊</span>
+      <h2>Купайся со взрослыми</h2>
+      <p>В воду заходи только с родителями. Нельзя купаться одному!</p>
+    </div>
+    <div class="tip">
+      <span class="icon">🚦</span>
+      <h2>Правила дороги</h2>
+      <p>Переходи дорогу только на зелёный свет и по «зебре».</p>
+    </div>
+    <div class="tip">
+      <span class="icon">🚲</span>
+      <h2>Велосипед и шлем</h2>
+      <p>Катайся в шлеме и не выезжай на дорогу для машин.</p>
+    </div>
+    <div class="tip">
+      <span class="icon">🍦</span>
+      <h2>Мой руки и фрукты</h2>
+      <p>Перед едой мой руки. Немытые фрукты могут быть опасны!</p>
+    </div>
+    <div class="tip">
+      <span class="icon">☎️</span>
+      <h2>Знай номер 112</h2>
+      <p>Если что-то случилось — звони <b>112</b> или зови взрослых.</p>
+    </div>
+  </div>
+</body>
+</html>

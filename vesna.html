@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Весна — Безопасность</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: 'Comic Sans MS', Arial, sans-serif;
+    background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+    min-height: 100vh;
+    padding: 20px;
+  }
+  .back {
+    display: inline-block;
+    background: #4CAF50;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(76,175,80,0.4);
+    transition: transform 0.2s;
+  }
+  .back:hover { transform: scale(1.08); }
+  h1 {
+    text-align: center;
+    color: #1b5e20;
+    font-size: 40px;
+    margin: 20px 0;
+    text-shadow: 2px 2px 0 white;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: 20px auto;
+  }
+  .tip {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    border-left: 8px solid #4CAF50;
+    transition: transform 0.3s;
+    animation: fadeIn 0.8s ease;
+  }
+  .tip:hover { transform: translateY(-8px) rotate(1deg); }
+  .tip .icon { font-size: 50px; display: block; margin-bottom: 10px; }
+  .tip h2 { color: #1b5e20; font-size: 20px; margin-bottom: 8px; }
+  .tip p { color: #444; font-size: 16px; line-height: 1.5; }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+</head>
+<body>
+  <a href="index.html" class="back">⬅ Назад на главную</a>
+  <h1>🌸 Безопасность весной</h1>
+
+  <div class="grid">
+    <div class="tip">
+      <span class="icon">💧</span>
+      <h2>Осторожно, лужи</h2>
+      <p>Весной много луж и грязи. Не бегай по мокрым дорогам — можно поскользнуться.</p>
+    </div>
+    <div class="tip">
+      <span class="icon">🧊</span>
+      <h2>Лёд тает!</h2>
+      <p>Весной лёд на реке тонкий и опасный. Ни в коем случае не выходи на него!</p>
+    </div>
+    <div class="tip">
+      <span class="icon">🌊</span>
+      <h2>Не подходи к ручьям</h2>
+      <p>Весенние ручьи быстрые. Не играй рядом с канавами и реками.</p>
+    </div>
+    <div class="tip">
+      <span class="icon">🌂</span>
+      <h2>Бери зонт</h2>
+      <p>Весной часто идёт дождь. Одевайся по погоде и не промокай!</p>
+    </div>
+    <div class="tip">
+      <span class="icon">🌷</span>
+      <h2>Не трогай незнакомые цветы</h2>
+      <p>Некоторые растения могут быть ядовитыми. Не рви и не ешь их!</p>
+    </div>
+    <div class="tip">
+      <span class="icon">☎️</span>
+      <h2>Зови на помощь</h2>
+      <p>Если попал в беду — звони <b>112</b> или позови взрослых.</p>
+    </div>
+  </div>
+</body>
+</html>

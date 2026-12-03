@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Безопасность для детей — Главная</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: 'Comic Sans MS', 'Arial', sans-serif;
+    background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+    min-height: 100vh;
+    padding: 20px;
+    overflow-x: hidden;
+  }
+  .header {
+    text-align: center;
+    padding: 30px 20px;
+  }
+  .header h1 {
+    font-size: 42px;
+    color: #2c3e50;
+    text-shadow: 3px 3px 0 #fff, 6px 6px 0 rgba(0,0,0,0.1);
+    animation: bounce 2s infinite;
+  }
+  .header p {
+    font-size: 20px;
+    color: #555;
+    margin-top: 15px;
+  }
+  @keyframes bounce {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+  .cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+  }
+  .card {
+    width: 240px;
+    height: 300px;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+  .card:hover {
+    transform: translateY(-12px) scale(1.05);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.3);
+  }
+  .card .emoji {
+    font-size: 90px;
+    margin-bottom: 15px;
+    animation: float 3s ease-in-out infinite;
+  }
+  @keyframes float {
+    0%,100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-15px) rotate(5deg); }
+  }
+  .card .sub { font-size: 14px; font-weight: normal; opacity: 0.9; margin-top: 8px; padding: 0 10px; text-align:center;}
+  .zima  { background: linear-gradient(135deg, #89f7fe, #66a6ff); }
+  .vesna { background: linear-gradient(135deg, #a8e063, #56ab2f); }
+  .leto  { background: linear-gradient(135deg, #f7971e, #ffd200); }
+  .osen  { background: linear-gradient(135deg, #d38312, #a83279); }
+  .footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #555;
+    font-size: 16px;
+  }
+  .snow, .petal, .sun, .leaf {
+    position: fixed;
+    pointer-events: none;
+    font-size: 24px;
+    animation: fall 8s linear infinite;
+    opacity: 0.7;
+  }
+  @keyframes fall {
+    0% { transform: translateY(-50px) rotate(0deg); }
+    100% { transform: translateY(100vh) rotate(360deg); }
+  }
+</style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>🛡️ Безопасность для детей</h1>
+    <p>Выбери время года и узнай, как быть в безопасности!</p>
+  </div>
+
+  <div class="cards">
+    <a href="zima.html" class="card zima">
+      <div class="emoji">❄️</div>
+      <div>Зима</div>
+      <div class="sub">Мороз, лёд, сосульки</div>
+    </a>
+    <a href="vesna.html" class="card vesna">
+      <div class="emoji">🌸</div>
+      <div>Весна</div>
+      <div class="sub">Лужи, ручьи, сосульки</div>
+    </a>
+    <a href="leto.html" class="card leto">
+      <div class="emoji">☀️</div>
+      <div>Лето</div>
+      <div class="sub">Солнце, вода, дорога</div>
+    </a>
+    <a href="osen.html" class="card osen">
+      <div class="emoji">🍂</div>
+      <div>Осень</div>
+      <div class="sub">Дождь, тёмно, скользко</div>
+    </a>
+  </div>
+
+  <div class="footer">
+    Нажми на карточку, чтобы узнать правила 👆
+  </div>
+
+  <script>
+    // Падающие снежинки/листья для красоты
+    const icons = ['❄️','🌸','☀️','🍂','🍁','💧'];
+    for (let i = 0; i < 15; i++) {
+      const el = document.createElement('div');
+      el.className = 'snow';
+      el.textContent = icons[Math.floor(Math.random()*icons.length)];
+      el.style.left = Math.random()*100 + 'vw';
+      el.style.animationDelay = Math.random()*8 + 's';
+      el.style.fontSize = (16 + Math.random()*20) + 'px';
+      document.body.appendChild(el);
+    }
+  </script>
+
+</body>
+</html>

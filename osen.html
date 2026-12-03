@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Осень — Безопасность</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: 'Comic Sans MS', Arial, sans-serif;
+    background: linear-gradient(135deg, #ffe0b2 0%, #ffcc80 100%);
+    min-height: 100vh;
+    padding: 20px;
+  }
+  .back {
+    display: inline-block;
+    background: #E65100;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(230,81,0,0.4);
+    transition: transform 0.2s;
+  }
+  .back:hover { transform: scale(1.08); }
+  h1 {
+    text-align: center;
+    color: #bf360c;
+    font-size: 40px;
+    margin: 20px 0;
+    text-shadow: 2px 2px 0 white;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: 20px auto;
+  }
+  .tip {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    border-left: 8px solid #E65100;
+    transition: transform 0.3s;
+    animation: fadeIn 0.8s ease;
+  }
+  .tip:hover { transform: translateY(-8px) rotate(1deg); }
+  .tip .icon { font-size: 50px; display: block; margin-bottom: 10px; }
+  .tip h2 { color: #bf360c; font-size: 20px; margin-bottom: 8px; }
+  .tip p { color: #444; font-size: 16px; line-height: 1.5; }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+</head>
+<body>
+  <a href="index.html" class="back">⬅ Назад на главную</a>
+  <h1>🍂 Безопасность осенью</h1>
+
+  <div class="grid">
+    <div class="tip">
+      <span class="icon">☔</span>
+      <h2>Дождь и зонт</h2>
+      <p>Осенью часто дождь. Бери зонт и надевай непромокаемую куртку.</p>
+    </div>
+    <div class="tip">
+      <span class="icon">🌫️</span>
+      <h2>Туман на дороге</h2>
+      <p>В туман плохо видно. Переходи дорогу очень внимательно!</p>
+    </div>
+    <div class="tip">
+      <span class="icon">🌙</span>
+      <h2>Темнеет рано</h2>
+      <p>Осенью рано темнеет. Носи светоотражатель на одежде.</p>
+    </div>
+    <div class="tip">
+      <span class="icon">🍁</span>
+      <h2>Скользкие листья</h2>
+      <p>Мокрые листья на асфальте очень скользкие. Не бегай по ним!</p>
+    </div>
+    <div class="tip">
+      <span class="icon">🍄</span>
+      <h2>Не ешь грибы</h2>
+      <p>Не собирай и не ешь грибы без взрослых — они могут быть ядовитыми!</p>
+    </div>
+    <div class="tip">
+      <span class="icon">☎️</span>
+      <h2>Помни 112</h2>
+      <p>Если нужна помощь — звони <b>112</b> или зови взрослых.</p>
+    </div>
+  </div>
+</body>
+</html>
